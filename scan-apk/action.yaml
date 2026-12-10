@@ -38,7 +38,7 @@ outputs:
 runs:
   using: composite
   steps:
-    - uses: chainguard-dev/actions/setup-registry@2993c8809dbe6a42dd25a9029084911611d971d2 # v1.8.3
+    - uses: chainguard-dev/actions/setup-registry@66cc166db82dbe7322a81f751e1208ec9ce7d96b # v1.8.5
       with:
         port: 1234
 
@@ -78,7 +78,7 @@ runs:
         tag: localhost:1234/apk-scan
 
     - id: grype-scan
-      uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+      uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
       with:
         image: localhost:1234/apk-scan
         fail-build: false
